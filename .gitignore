@@ -1,0 +1,17 @@
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Cursor/VSCode
+.vscode/
+.cursor/
+
+# Personal documents (avoid committing)
+*.pdf
+doc preventivo/
+passeport..pdf
+laureat.pdf
+maturita.pdf
+CV NANA NANA HUBERT CYRILLE.pdf
+

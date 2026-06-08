@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Actualités tech STKM_SOFT — tendances web, mobile, IA et cybersécurité en Afrique et en Europe.">
+  <meta name="theme-color" content="#1a0a22">
+  <meta property="og:title" content="STKM_SOFT — Actualités tech">
+  <meta property="og:description" content="Tendances technologiques pour rester informé : web, mobile, IA, cloud et sécurité.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="logo.png">
+  <title>STKM_SOFT — Actualités tech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="logo-link">
+        <img src="logo.png" alt="STKM_SOFT" class="logo-img" width="48" height="48">
+        <span class="logo-text">STKM_SOFT</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="primary-navigation">
+        <li><a href="index.html#services" data-i18n="navServices">Services</a></li>
+        <li><a href="index.html#projets" data-i18n="navProjects">Nos projets</a></li>
+        <li><a href="actualites.html" data-i18n="navNews" aria-current="page">Actualités</a></li>
+        <li><a href="index.html#avantages" data-i18n="navWhy">Pourquoi nous</a></li>
+        <li><a href="index.html#contact" data-i18n="navContact">Contact</a></li>
+      </ul>
+      <div class="lang-switcher" role="group" aria-label="Langue">
+        <button type="button" class="lang-btn active" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="lang-btn" data-lang="it" aria-pressed="false">IT</button>
+      </div>
+      <a href="index.html#contact" class="btn btn-nav" data-i18n="navCta">Consultation gratuite</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section news-hero">
+      <div class="container">
+        <p class="hero-label" data-i18n="newsLabel">Tech news</p>
+        <h1 class="section-title news-page-title" data-i18n-html="newsPageTitle">Actualités <span class="accent">tech</span></h1>
+        <p class="section-subtitle" data-i18n="newsPageIntro">
+          Restez informé des tendances web, mobile, IA et cybersécurité — en Afrique et en Europe.
+        </p>
+        <p class="news-update" id="newsLastUpdate">Dernière mise à jour : —</p>
+      </div>
+    </section>
+
+    <section class="section news-section">
+      <div class="container">
+        <div class="news-list" id="newsList" aria-live="polite"></div>
+        <p class="news-note" data-i18n="newsNote">
+          Ces actualités sont sélectionnées par STKM_SOFT pour informer nos clients et visiteurs.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="logo-link footer-logo">
+        <img src="logo.png" alt="" width="36" height="36">
+        <span>STKM_SOFT</span>
+      </a>
+      <p data-i18n="footerTagline">Web &amp; Mobile App Development</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/overflow_bit?igsh=MXRueXFvMHpkNGNrNg==" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>@overflow_bit</span></a>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> STKM_SOFT. <span data-i18n="footerRights">Tous droits réservés.</span></p>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="news.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
