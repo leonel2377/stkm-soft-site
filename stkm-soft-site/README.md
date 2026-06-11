@@ -19,7 +19,7 @@ Site web statique pour STKM_SOFT (développement web & mobile).
 2. Aller dans `public_html/`
 3. Uploader **tous les fichiers** de ce dossier :
    - `index.html`, `actualites.html`
-   - `styles.css`, `script.js`, `i18n.js`, `news.js`
+   - `styles.css`, `script.js`, `i18n.js`, `news.js`, `projects.js`
    - `logo.png`, `favicon.svg`
 4. Activer le **SSL gratuit** dans hPanel
 5. Vérifier : `https://votre-domaine.com`

@@ -121,3 +121,20 @@ if (form) {
   // Efface le feedback quand l'utilisateur retouche le formulaire
   form.addEventListener('input', hideFeedback, { once: false });
 }
+
+// ── Animations au scroll ────────────────────────────
+const scrollObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        scrollObserver.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+);
+
+document.querySelectorAll('.animate-on-scroll').forEach((el) => {
+  scrollObserver.observe(el);
+});

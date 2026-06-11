@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="STKM_SOFT — Développement de sites web et applications mobiles sur mesure. Design moderne, livraison rapide, tarifs accessibles.">
-  <meta name="theme-color" content="#1a0a22">
+  <meta name="theme-color" content="#fff8f3">
   <meta property="og:title" content="STKM_SOFT — Web & Mobile App Development">
   <meta property="og:description" content="STKM_SOFT — Développement de sites web et applications mobiles sur mesure. Design moderne, livraison rapide, tarifs accessibles.">
   <meta property="og:type" content="website">
@@ -27,15 +27,15 @@
     }
     .form-feedback.success {
       display: block;
-      background: rgba(34, 197, 94, 0.15);
-      border: 1px solid rgba(34, 197, 94, 0.4);
-      color: #4ade80;
+      background: rgba(34, 197, 94, 0.12);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: #15803d;
     }
     .form-feedback.error {
       display: block;
-      background: rgba(232, 93, 76, 0.15);
-      border: 1px solid rgba(232, 93, 76, 0.4);
-      color: #f87171;
+      background: rgba(239, 68, 68, 0.1);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: #dc2626;
     }
     .btn-primary:disabled {
       opacity: 0.6;
@@ -78,7 +78,7 @@
   <main>
     <section class="hero">
       <div class="container hero-grid">
-        <div class="hero-content">
+        <div class="hero-content animate-on-scroll">
           <p class="hero-label" data-i18n="heroLabel">Web &amp; Mobile App Development</p>
           <h1 data-i18n-html="heroTitle">Vos idées,<br><span class="gradient-text">des apps &amp; sites</span> qui performent</h1>
           <p class="hero-desc" data-i18n="heroDesc">
@@ -89,7 +89,7 @@
             <a href="#services" class="btn btn-outline" data-i18n="heroCta2">Nos services</a>
           </div>
         </div>
-        <div class="hero-visual" aria-hidden="true">
+        <div class="hero-visual animate-on-scroll animate-delay-2" aria-hidden="true">
           <div class="hero-orbit"></div>
           <div class="devices">
             <div class="device laptop">
@@ -112,7 +112,7 @@
     </section>
 
     <section id="services" class="section services">
-      <div class="container">
+      <div class="container animate-on-scroll">
         <h2 class="section-title" data-i18n-html="servicesTitle">Nos <span class="accent">services</span></h2>
         <div class="cards">
           <article class="card">
@@ -134,14 +134,15 @@
     </section>
 
     <section id="projets" class="section projects">
-      <div class="container">
+      <div class="container animate-on-scroll">
         <h2 class="section-title" data-i18n-html="projectsTitle">Nos <span class="accent">projets</span></h2>
-        <p class="section-subtitle" data-i18n="projectsSoon">Bientôt disponible.</p>
+        <p class="section-subtitle" data-i18n="projectsIntro">Quelques réalisations livrées pour nos clients.</p>
+        <div class="cards projects-grid" id="projectsList"></div>
       </div>
     </section>
 
     <section id="avantages" class="section why">
-      <div class="container why-grid">
+      <div class="container why-grid animate-on-scroll">
         <div>
           <h2 class="section-title" data-i18n-html="whyTitle">Pourquoi <span class="accent">nous choisir</span> ?</h2>
           <ul class="check-list">
@@ -160,7 +161,7 @@
     </section>
 
     <section id="contact" class="section contact">
-      <div class="container contact-inner">
+      <div class="container contact-inner animate-on-scroll">
         <h2 class="section-title" data-i18n-html="contactTitle">Nous <span class="accent">contacter</span></h2>
         <p class="contact-intro" data-i18n="contactIntro">Un projet web ou mobile ? Écrivez-nous ou appelez-nous.</p>
         <div class="contact-cards">
@@ -232,6 +233,7 @@
   </footer>
 
   <script src="i18n.js"></script>
+  <script src="projects.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
